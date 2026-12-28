@@ -1,0 +1,8 @@
+{
+  "engine": "4.8-stable (official)",
+  "format": 1,
+  "recipe": "recetas/2026.12.28.1500.bin",
+  "recipe_sha256": "9723cb0d136d1ef03b9e6cda69f243f7e7f9a21c173be5b4e972b2ac8550106a",
+  "sha256": "5b9d038116f387d6e676dbe384484b084f595f04864bb44f1b8abb7d5c9e0574",
+  "version": "2026.12.28.1500"
+}
