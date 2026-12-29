@@ -1,8 +1,8 @@
 {
   "engine": "4.8-stable (official)",
   "format": 1,
-  "recipe": "recetas/2026.12.29.2130.bin",
-  "recipe_sha256": "34d91029f1458f6dcd2b51dd2189b0ba1f91cba8f4f2b38f5c65529a361bf244",
-  "sha256": "f6b32b05429def3304dbeb21cc69af7752978473154d0343b5740a5b0218d198",
-  "version": "2026.12.29.2130"
+  "recipe": "recetas/2026.12.29.2200.bin",
+  "recipe_sha256": "71b4a4a7fde9dc5a3c19228c19e2afb41981df7eda3acb77998336f8a9954c08",
+  "sha256": "6765dc354349fdb6e9bd2524964bb3d2a4533a710d54ca725b89d6a3e8da3581",
+  "version": "2026.12.29.2200"
 }
